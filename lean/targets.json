@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211159-66C0-MaximumNewDistinctPrimeCountTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bd0bdf93a50fbda165fcd8ef5caf5ef3cfe66e8ad3b0e479e55a579fce3b0ef3",
+      "source": {
+        "revision": "9a12c06d9afa7e08269922223807c3ed990ed1cc",
+        "path": "README.md",
+        "sha256": "8196c2956d91875d08d2f70326c8d01b4a23f735f355d1830054d654d8abb371",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 428, the conjecture immediately following the definition of the maximum over nonnegative offsets.",
+        "prior_credit": "Erdős and Selfridge proposed the divergence and proved the exact exceptions to the bound above one. Bloom records the divergence as the main question of Erdős Problem 889."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $v_0(n)\\to+\\infty$ as $n\\to\\infty$? For each fixed bound, does every sufficiently large starting integer have an offset whose count exceeds the bound?",
+          "title": "Erdős Problem 889 on divergence of the maximum number of new prime factors",
+          "value": "The formal statement specifies eventual growth at every large starting integer and includes offset zero."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，是否有 $v_0(n)\\to+\\infty$？对任意固定的界，每个充分大的起点是否都有一个计数超过该界的偏移量？",
+          "title": "埃尔德什第 889 题的新出现素因子数最大值发散猜想",
+          "value": "形式化刻画所有充分大起点上的增长条件，并计入偏移量零。"
+        }
+      }
+    }
+  }
 }
